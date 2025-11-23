@@ -4,10 +4,8 @@
 
 namespace QLMH.Data.Migrations
 {
-    /// <inheritdoc />
     public partial class AddStockQuantity : Migration
     {
-        /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.CreateIndex(
